@@ -53,6 +53,8 @@ O Dashboard foi construído no **Looker Studio**, priorizando a experiência do 
 
 🚀 **[CLIQUE AQUI PARA ACESSAR O DASHBOARD INTERATIVO](https://lookerstudio.google.com/reporting/961784d0-5c71-4e5b-a5a6-fa90d4b9067b)**
 
+<img width="901" height="677" alt="dashboard" src="https://github.com/user-attachments/assets/343647a4-eaf5-4842-9af0-08efc342544d" />
+
 ---
 
 ## 🔹 6. Declaração de Autorização
